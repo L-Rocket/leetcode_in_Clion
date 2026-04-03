@@ -3,4 +3,7 @@ project(firstMissingPositive)
 
 set(CMAKE_CXX_STANDARD 20)
 
-add_executable(firstMissingPositive main.cpp)
+add_executable(firstMissingPositive main.cpp
+        test.cpp
+        Polynomial.cpp
+        Polynomial.h)
